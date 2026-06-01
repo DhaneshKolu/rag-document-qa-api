@@ -1,0 +1,15 @@
+.env
+*.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+tmp_uploads/
+embedding/cache_store/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local

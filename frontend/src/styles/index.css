@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  background: #050816;
+  --app-bg: #050816;
+  --app-surface: rgba(11, 16, 31, 0.78);
+  --app-border: rgba(255, 255, 255, 0.10);
+  --app-shadow: 0 18px 60px rgba(3, 6, 15, 0.40);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at top, rgba(34, 176, 176, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(255, 122, 95, 0.12), transparent 24%),
+    linear-gradient(180deg, #050816 0%, #070c18 100%);
+  color: rgb(226 232 240);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(69, 200, 200, 0.22);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.42);
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply border border-white/10 bg-white/5 backdrop-blur-xl shadow-soft;
+  }
+
+  .glass-panel-strong {
+    @apply border border-white/12 bg-white/[0.07] backdrop-blur-2xl shadow-glow;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-white via-slate-100 to-accent-200 bg-clip-text text-transparent;
+  }
+
+  .grid-overlay {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .soft-ring {
+    box-shadow: 0 0 0 1px rgba(125, 224, 224, 0.14), 0 0 0 6px rgba(125, 224, 224, 0.03);
+  }
+}
+
+.prose code::before,
+.prose code::after {
+  content: none;
+}
+
+.prose pre {
+  margin: 0;
+}
+
+.prose p,
+.prose li {
+  color: rgb(226 232 240);
+}
+
+.prose strong {
+  color: white;
+}

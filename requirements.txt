@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+groq
+sentence-transformers
+nltk
+psycopg2-binary
+PyMuPDF
+python-dotenv
+langchain-text-splitters
